@@ -92,12 +92,6 @@ This repository contains:
 - Power BI dashboard file.
 - Dashboard screenshot.
 
-Data Limitations
-
-YouTube views, likes and comments can change over time. Therefore, the figures presented reflect the data collected and updated for this project.
-
-The dataset was collected using selected YouTube search terms, so it should not be considered a complete record of every Nollywood movie uploaded in 2026.
-
 Conclusion
 
 This project demonstrates how Python and Power BI can be combined to collect, prepare, analyse and visualise entertainment data.
